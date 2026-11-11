@@ -343,3 +343,8 @@ main p,main li,main dd,main td,main a,.contact-card,.site-footer a{overflow-wrap
 .home-hero .blocks .b-teal,.home-hero .blocks .b-white{display:none}
 @media(max-width:900px){.home-hero:before{background:linear-gradient(180deg,rgba(7,60,60,.88) 0%,rgba(7,60,60,.78) 100%)}.home-hero .wrap{align-items:center}}
 @media(min-width:901px){.home-hero .blocks{margin-top:-36px;justify-self:end}}
+.site-footer .faddr{color:var(--gray);margin-bottom:8px}
+.srcbox{margin-top:18px;padding-top:12px;border-top:1px solid var(--line,#e5e7eb)}
+.srcbox h3{font-size:1rem;margin:0 0 6px}
+.srcbox ul{margin:0;padding-left:18px;font-size:.92rem}
+.srcbox a{overflow-wrap:anywhere}
